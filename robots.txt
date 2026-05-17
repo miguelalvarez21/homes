@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://homes.naturallhn.com/sitemap.xml
